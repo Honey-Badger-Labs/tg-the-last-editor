@@ -1,0 +1,29 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>The Last Editor • Tomorrow Gazette</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e7dfcb;color:#1b211e;font:18px Georgia,serif;--red:#bd301d}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.11;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg' width='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main{width:min(1140px,96%);margin:2vh auto;padding:18px 3% 14px;background:#f5efdb;box-shadow:0 4px 25px #37261422}
+header,footer,.row,.strip,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+small,button,footer,.strip,.tag,nav,a{font: bold 14px 'Courier New',monospace;letter-spacing:.045em;text-transform:uppercase;color:inherit}
+header{border-bottom:2px solid;padding:0 0 12px}button,a{cursor:pointer;background:none;border:0;padding:6px 0;text-decoration:underline;text-underline-offset:4px}button:hover,a:hover{color:var(--red)}
+.logo{font:bold 23px Georgia;letter-spacing:-1px}.logo i,.red{color:var(--red)}
+h1{text-align:center;font:1000 clamp(32px,8.6vw,103px)/1 Arial,sans-serif;letter-spacing:-.065em;margin:9px 0 12px;transform:scaleY(1.12)}
+.strip{padding:9px 0;border-top:5px solid;border-bottom:1px solid}
+article{display:grid;grid-template-columns:1.16fr 1fr;gap:3%;margin:22px auto}
+aside{border-left:1px solid;padding-left:6%}
+canvas{width:100%;display:block;border:1px solid;margin-bottom:16px}
+h2{font:bold clamp(34px,3.7vw,52px)/.98 Georgia;letter-spacing:-.045em;margin:12px 0}
+p{line-height:1.36;margin:10px 0 16px}
+.tag{display:inline-block;background:var(--red);color:#fff6df;padding:6px 10px}
+.choice{width:100%;text-decoration:none;display:flex;align-items:center;text-align:left;gap:14px;text-transform:none;font:bold 18px Georgia;letter-spacing:0;border:1.5px solid;margin:10px 0;padding:12px}
+.choice b{font:bold 17px monospace;border:1px solid;padding:5px 9px;color:var(--red)}
+.choice:hover,.choice:focus-visible{background:#1b211e;color:#fff5db}.choice:hover b{color:#ff907b}
+.row{margin:0 0 18px;gap:20px}.metric{flex:1}progress{display:block;margin-top:6px;width:100%;height:8px;border:0;accent-color:#1b211e}progress::-webkit-progress-bar{background:#d7cfb9}progress::-webkit-progress-value{background:#1b211e}progress.hot::-webkit-progress-value{background:var(--red)}
+.note{font:16px/1.35 'Courier New',monospace;padding:12px;border-block:1px dashed;background:#e9e2ce;margin:14px 0}footer{border-top:4px double;padding-top:10px}dialog{background:#f5efdb;color:inherit;max-width:min(94%,490px);padding:25px}dialog::backdrop{background:#151909bb}li{margin:10px 0}dialog button{margin-right:18px}
+@media(max-width:740px){main{width:100%;margin:0;padding:14px 4%}article{display:block;margin:12px 0}aside{padding:0;border:0}canvas{height:clamp(120px,36vw,215px);object-fit:cover;object-position:50% 42%;margin-bottom:10px}.strip span:nth-child(2),footer span{display:none}.logo{font-size:19px}nav{gap:9px}.row{margin-bottom:10px}.choice{padding:8px;font-size:17px}p{font-size:17px}h1{font-size:9.9vw}header{padding-bottom:6px}small,nav button,.strip{font-size:13px}.note{margin:10px 0;padding:8px}}
+@media print{button,nav,footer{display:none}main{box-shadow:none;width:100%}body:before{display:none}}
+</style>
+<main><header><div class=logo>Tomorrow <i>Gazette</i></div><nav><button onclick="archive()">Archive</button><button onclick="guide()">Rules</button></nav></header>
+<h1>THE LAST EDITOR</h1><div class=strip><span>Johannesburg</span><span>Friday • 15 July 2089</span><span id=time class=red></span></div>
+<article><div><canvas width=1000 height=540></canvas><div id=story></div></div><aside><div id=stats class=row></div><div id=desk></div></aside></article>
+<footer><a href="https://tg-signal-drift-2089.peppylace32.chatgpt.site">Play Signal Drift</a><span>Honey Badger Labs • Arcade</span><button onclick="restart()">Restart</button></footer>
+</main><dialog></dialog><script src=story.js></script><script src=print.js></script><script src=game.js></script></html>
